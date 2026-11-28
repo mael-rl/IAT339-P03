@@ -5,15 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Marielle Reyes Lao | Portfolio</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
   </head>
   <body>
     <header>
       <div class="container">
         <a class="logo" href="index.html">i<span>(</span>M<span>)</span>RL</a>
         <div class="menu">
-          <a href="index.html#work">(Work)</a>
-          <a href="index.html#about">(About)</a>
-          <a href="index.html#contact">(Contact)</a>
+          <a href="index.html#work">(Works)</a>
+          <a href="about.html">(About)</a>
+          <!-- REPLACE: put your Google Drive resume link in -->
+          <a href="#" target="_blank">(Resume)</a>
         </div>
       </div>
     </header>
@@ -22,9 +27,12 @@
     <!-- grey background is a placeholder for the video -->
     <section class="hero">
       <div class="hero-text">
-        <h1>Moving through creative mediums. Bound by none.</h1>
+        <h1>
+          Moving through creative mediums. Bound by
+          <span class="underline">none.</span>
+        </h1>
         <p class="big-text">I'm Marielle Reyes Lao.</p>
-        <p class="big-text">
+        <p class="sub-text">
           Currently
           <span class="slot"
             >(<b id="current" class="highlight" aria-live="polite"
@@ -95,18 +103,105 @@
     </section>
     <!-- // HERO -->
 
-    <!-- WORKS -->
-    <section id="works"></section>
-    <!-- WORKS -->
+    <!-- WORK // -->
+    <section id="work">
+      <div class="container">
+        <h2>Design Works</h2>
 
-    <!-- ABOUT -->
-    <section id="about"></section>
-    <!-- ABOUT -->
+        <p>
+          <a class="button button-outline" href="works.html">View all works</a>
+        </p>
 
-    <!-- CONTACT -->
-    <section id="contact"></section>
-    <!-- CONTACT -->
+        <div class="row">
+          <!-- WORK 1: DJ NO MO -->
+          <div class="col work">
+            <img
+              class="work-image"
+              src="images/djnomo1.png"
+              alt="DJ NO MO poster and image"
+            />
 
+            <h3>DJ NO MO</h3>
+            <p class="grey">
+              Interactive Systems &middot; Arduino &middot; Processing &middot;
+              Team of 4
+            </p>
+            <p>
+              An interactive music curator that makes music recommendations feel
+              less like an algorithm and more like a person.
+            </p>
+            <a class="button" href="process-1.html">Read More</a>
+          </div>
+
+          <!-- WORK 2: ROLLO -->
+          <div class="col work">
+            <img
+              class="work-image"
+              src="./images/rollo1.png"
+              alt="ROLLO poster & app screens"
+            />
+
+            <h3>ROLLO</h3>
+            <p class="grey">
+              UX/UI; Product Design &middot; Figma &middot; 2-week design jam
+              &middot; Team of 4
+            </p>
+            <p>
+              A playful mobile app concept that ends the "I don't know, what do
+              you wanna do?" loop.
+            </p>
+            <a class="button" href="process-2.html">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- // WORK -->
+
+    <footer>
+      <div class="container footer-row">
+        <!-- left: logo + copyright -->
+        <div class="footer-brand">
+          <a class="logo" href="index.html">i<span>(</span>M<span>)</span>RL</a>
+          <p>&copy; 2026 Marielle Reyes Lao</p>
+        </div>
+
+        <!-- SOCIAL: icons come from Font Awesome (linked in the <head>) -->
+        <!-- REPLACE: put your real Instagram and TikTok links in -->
+        <div class="footer-col">
+          <p class="footer-label">Socials</p>
+          <div class="footer-icons">
+            <a
+              href="https://www.linkedin.com/in/mreyeslao/"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://www.tiktok.com/" aria-label="TikTok"
+              ><i class="fa-brands fa-tiktok"></i
+            ></a>
+            <a href="https://www.twitch.tv/mariellerl" aria-label="Twitch"
+              ><i class="fa-brands fa-twitch"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <!-- EMAIL -->
+        <div class="footer-col">
+          <p class="footer-label">Contact</p>
+          <a href="mailto:mariellearl@gmail.com">mariellearl@gmail.com</a>
+        </div>
+
+        <!-- SITE -->
+        <div class="footer-col">
+          <p class="footer-label">Site</p>
+          <a href="styleguide.html">Style guide</a>
+          <a href="https://github.com/mael-rl/IAT339-P03">GitHub repo</a>
+        </div>
+      </div>
+    </footer>
     <script src="js/hero.js"></script>
   </body>
 </html>

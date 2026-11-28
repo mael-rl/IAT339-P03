@@ -5,15 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Style Guide | i(M)RL</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
   </head>
   <body>
     <header>
       <div class="container">
         <a class="logo" href="index.html">i<span>(</span>M<span>)</span>RL</a>
         <div class="menu">
-          <a href="index.html#work">(Work)</a>
-          <a href="index.html#about">(About)</a>
-          <a href="index.html#index">(Index)</a>
+          <a href="index.html#work">(Works)</a>
+          <a href="about.html">(About)</a>
+          <!-- REPLACE: put your Google Drive resume link in -->
+          <a href="#" target="_blank">(Resume)</a>
         </div>
       </div>
     </header>
@@ -467,9 +472,9 @@
             >&lt;header&gt; &lt;div class="container"&gt; &lt;a class="logo"
             href="index.html"&gt;i&lt;span&gt;(&lt;/span&gt;M&lt;span&gt;)&lt;/span&gt;RL&lt;/a&gt;
             &lt;div class="menu"&gt; &lt;a
-            href="index.html#work"&gt;(Work)&lt;/a&gt; &lt;a
-            href="index.html#about"&gt;(About)&lt;/a&gt; &lt;a
-            href="index.html#index"&gt;(Index)&lt;/a&gt; &lt;/div&gt;
+            href="index.html#work"&gt;(Works)&lt;/a&gt; &lt;a
+            href="about.html"&gt;(About)&lt;/a&gt; &lt;a
+            href="#"&gt;(Resume)&lt;/a&gt; &lt;/div&gt;
             &lt;/div&gt; &lt;/header&gt;</code
           >
 
@@ -480,9 +485,10 @@
                 >i<span>(</span>M<span>)</span>RL</a
               >
               <div class="menu">
-                <a href="index.html#work">(Work)</a>
-                <a href="index.html#about">(About)</a>
-                <a href="index.html#index">(Index)</a>
+                <a href="index.html#work">(Works)</a>
+                <a href="about.html">(About)</a>
+                <!-- REPLACE: put your Google Drive resume link in -->
+          <a href="#" target="_blank">(Resume)</a>
               </div>
             </div>
           </header>
@@ -716,18 +722,38 @@
 
     
     <footer>
-      <div class="container">
-        <a class="logo" href="index.html" style="font-size: 40px"
-          >i<span>(</span>M<span>)</span>RL</a
-        >
-        <p class="grey">
-          &copy; 2026 Marielle Reyes Lao &middot;
-          <a href="#">Back to top &uarr;</a>
-        </p>
-        <a href="https://github.com/mael-rl/IAT339-P03"> GitHub Repo</a>
-        <p>Socials
-            <a href="https://www.linkedin.com/in/mreyeslao/">LinkedIn</a>
-        </p>
+      <div class="container footer-row">
+        <!-- left: logo + copyright -->
+        <div class="footer-brand">
+          <a class="logo" href="index.html">i<span>(</span>M<span>)</span>RL</a>
+          <p>&copy; 2026 Marielle Reyes Lao</p>
+        </div>
+
+        <!-- SOCIAL: icons come from Font Awesome (linked in the <head>) -->
+        <!-- REPLACE: put your real Instagram and TikTok links in -->
+        <div class="footer-col">
+          <p class="footer-label">Socials</p>
+          <div class="footer-icons">
+            <a href="https://www.linkedin.com/in/mreyeslao/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.twitch.tv/mariellerl" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <!-- EMAIL -->
+        <div class="footer-col">
+          <p class="footer-label">Contact</p>
+          <a href="mailto:mariellearl@gmail.com">mariellearl@gmail.com</a>
+        </div>
+
+        <!-- SITE -->
+        <div class="footer-col">
+          <p class="footer-label">Site</p>
+          <a href="styleguide.html">Style guide</a>
+          <a href="https://github.com/mael-rl/IAT339-P03">GitHub repo</a>
+        </div>
       </div>
     </footer>
   </body>
