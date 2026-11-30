@@ -1,9 +1,9 @@
-// Hover, tap or tab to a floating word to change the "Currently" line.
-// Move away (or tap somewhere else) and it goes back to the default.
+// hover / tap / tab a floating word ** "currently" line changes
+// move off or tap somewhere else ** back to default
 
 const words = document.querySelectorAll(".hero-word");
 const current = document.querySelector("#current");
-const defaultText = current.textContent; // whatever is written in the HTML
+const defaultText = current.textContent; // whatever's in the html
 
 function showDoing(event) {
   current.textContent = event.currentTarget.dataset.doing;
@@ -14,14 +14,14 @@ function showDefault() {
 }
 
 words.forEach(function (word) {
-  word.addEventListener("mouseenter", showDoing); // mouse goes on
-  word.addEventListener("mouseleave", showDefault); // mouse goes off
-  word.addEventListener("focus", showDoing); // keyboard tabs on
-  word.addEventListener("blur", showDefault); // keyboard tabs off
+  word.addEventListener("mouseenter", showDoing); // mouse on
+  word.addEventListener("mouseleave", showDefault); // mouse off
+  word.addEventListener("focus", showDoing); // tab on
+  word.addEventListener("blur", showDefault); // tab off
   word.addEventListener("click", showDoing); // phones
 });
 
-// clicking or tapping anywhere that isn't a word goes back to default
+// click anywhere that isnt a word ** back to default
 document.addEventListener("click", function (event) {
   if (!event.target.closest(".hero-word")) {
     showDefault();

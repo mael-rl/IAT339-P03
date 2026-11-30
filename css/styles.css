@@ -1,4 +1,4 @@
-/* i(M)RL - Marielle Reyes Lao
+/* i(M)RL ** marielle reyes lao */
 
 /* ---------- colours ---------- */
 /* black:  #0A0A0A  (text)
@@ -42,7 +42,7 @@ section {
 }
 
 /* ---------- type ---------- */
-/* headings are ALL CAPS, paragraphs stay normal so they're easy to read */
+/* headings ALL CAPS, paragraphs normal so they're easy to read */
 h1,
 h2,
 h3 {
@@ -83,7 +83,7 @@ p {
   font-size: 14px;
 }
 
-/* yellow highlighter behind text */
+/* yellow highlighter */
 .highlight {
   background: #ffdd00;
   color: #0a0a0a;
@@ -103,7 +103,7 @@ p {
 }
 
 .logo span {
-  font-weight: 300; /* the thin ( ) */
+  font-weight: 300; /* skinny ( ) */
 }
 
 .logo-big {
@@ -189,7 +189,7 @@ a:focus {
   padding-left: 16px;
 }
 
-/* smaller version for the contact list */
+/* smaller list (not using rn) */
 .contact-links {
   max-width: 400px;
 }
@@ -216,16 +216,16 @@ a:focus {
 }
 
 /* ---------- work ---------- */
-/* .col centres text by default, so the work columns switch it back to left */
+/* .col centres stuff so this puts it back to left */
 .work {
   text-align: left;
 }
 
-/* same box for the grey placeholder and the real <img> */
+/* grey box + real pics use the same class so nothing jumps */
 .work-image {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover; /* crops the photo to fit instead of squishing it */
+  object-fit: cover; /* crop dont squish */
   background: #f2f2f2;
   color: #5e5e5e;
   font-size: 14px;
@@ -245,11 +245,11 @@ a:focus {
   gap: 48px;
 }
 
-/* side index: grey, sticks while you scroll */
+/* side index ** sticks while u scroll */
 .works-nav {
   flex: 0 0 160px;
   position: sticky;
-  top: 112px; /* header (64px) + a bit of space */
+  top: 112px; /* header is 64px + some room */
   align-self: flex-start;
   padding-top: 64px;
 }
@@ -265,7 +265,7 @@ a:focus {
   text-decoration: none;
 }
 
-/* the section you're on (set by js/works.js) */
+/* the section ur on (works.js adds this) */
 .works-nav a.active {
   color: #0a0a0a;
 }
@@ -276,20 +276,20 @@ a:focus {
 
 .works-content {
   flex: 1;
-  min-width: 0; /* stops wide content from pushing the page sideways */
+  min-width: 0; /* stops the page from scrolling sideways */
 }
 
 .works-content section {
   padding: 64px 0;
-  scroll-margin-top: 64px; /* so the sticky header doesn't cover the heading */
+  scroll-margin-top: 64px; /* so the header doesnt cover the heading */
 }
 
-/* extra room so the last section can scroll high enough to turn active */
+/* extra room so the last one can still turn active */
 .works-content section:last-child {
   min-height: 70vh;
 }
 
-/* as many columns as fit, each at least 220px wide */
+/* fits as many 220px+ columns as it can */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -300,38 +300,38 @@ a:focus {
   margin-bottom: 0;
 }
 
-/* wide box for photos of me / travel */
+/* wide ** travel pics */
 .work-image.wide {
   aspect-ratio: 16 / 9;
 }
 
-/* profile-photo box, a bit taller than wide */
+/* pfp box, a lil taller than wide */
 .work-image.portrait {
   aspect-ratio: 4 / 5;
   margin-bottom: 0;
 }
 
-/* about page: photo on the left (1/3), text on the right (2/3) */
+/* about ** pic left (1/3), words right */
 .about-intro {
   display: flex;
   gap: 48px;
 }
 
 .about-intro .work-image {
-  flex: none; /* don't grow or shrink, just use the width below */
+  flex: none; /* dont stretch, just stay 33% */
   width: 33%;
 }
 
 .about-text {
-  flex: 1; /* takes whatever space is left */
+  flex: 1; /* gets whatever space is left */
 }
 
-/* phone-shaped box for UGC / content videos */
+/* tall ** phone vids (ugc, content) */
 .work-image.tall {
   aspect-ratio: 9 / 16;
 }
 
-/* a whole clickable card: no underline, yellow title on hover */
+/* whole card is a link, title goes yellow on hover */
 .card {
   display: block;
   text-decoration: none;
@@ -352,7 +352,7 @@ a:focus {
 }
 
 /* ---------- footer ---------- */
-/* black footer, white text */
+/* black footer white text */
 footer {
   background: #0a0a0a;
   color: #ffffff;
@@ -364,7 +364,7 @@ footer a {
   text-decoration: none;
 }
 
-/* yellow hover needs black text, white on yellow can't be read */
+/* white on yellow is unreadable so go black */
 footer a:hover {
   color: #0a0a0a;
 }
@@ -373,7 +373,7 @@ footer a:focus {
   outline-color: #ffffff;
 }
 
-/* logo on the left, columns on the right */
+/* logo left, columns right */
 .footer-row {
   display: flex;
   gap: 64px;
@@ -388,7 +388,7 @@ footer a:focus {
   color: #ffffff;
 }
 
-/* logo goes black on the yellow highlight, like the other footer links */
+/* logo goes black on hover too */
 .footer-brand .logo:hover {
   color: #0a0a0a;
 }
@@ -398,7 +398,7 @@ footer a:focus {
   margin-bottom: 8px;
 }
 
-/* grey column titles, like SOCIAL / SECTIONS in the reference */
+/* little grey column titles */
 .footer-label {
   color: #d4d4d4;
   font-size: 12px;
@@ -407,7 +407,7 @@ footer a:focus {
   letter-spacing: 0.06em;
 }
 
-/* social icons sit in a row */
+/* icons in a row */
 .footer-icons {
   display: flex;
   gap: 16px;
@@ -427,11 +427,11 @@ footer a:focus {
 
 /* ---------- hero ---------- */
 .hero {
-  position: relative; /* the floating words are placed inside this */
-  min-height: calc(100vh - 64px); /* full screen minus header */
+  position: relative; /* floating words go inside this */
+  min-height: calc(100vh - 64px); /* full screen minus the header */
   padding: 48px 24px;
   border-top: 0;
-  /* background: #f2f2f2; placeholder until the video is in */
+  /* background: #f2f2f2; **TODO** video bg later */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -446,7 +446,7 @@ footer a:focus {
   margin: 0 auto 16px auto;
 }
 
-/* the thin ( ) around the current thing, like the logo */
+/* skinny ( ) like the logo */
 .slot {
   font-weight: 300;
 }
@@ -504,7 +504,7 @@ footer a:focus {
     flex-direction: column;
   }
 
-  /* about: photo stacks on top of the text */
+  /* about ** pic on top, words under */
   .about-intro {
     flex-direction: column;
     gap: 24px;
@@ -512,16 +512,16 @@ footer a:focus {
 
   .about-intro .work-image {
     width: 100%;
-    max-width: 320px; /* stays profile-picture size instead of full width */
+    max-width: 320px; /* keep it pfp sized */
   }
 
-  /* footer columns stack */
+  /* footer stacks */
   .footer-row {
     flex-direction: column;
     gap: 32px;
   }
 
-  /* side index becomes a row that sticks under the header */
+  /* side index turns into a row under the header */
   .works-layout {
     flex-direction: column;
     gap: 0;

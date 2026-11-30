@@ -1,18 +1,18 @@
-// Turns the side index link dark for the section you're looking at.
+// side index ** link goes dark for the section ur on
 
 // const links = document.querySelectorAll(".works-nav a");
 // const sections = document.querySelectorAll(".works-content section");
 
 // function markActive(id) {
 //   links.forEach(function (link) {
-//     // true for the link that points at this section, false for the rest
+//     // true for the link that matches this section, false for the rest
 //     const isMatch = link.getAttribute("href") === "#" + id;
 //     link.classList.toggle("active", isMatch);
 //   });
 // }
 
-// // IntersectionObserver tells us when a section crosses a line on the screen.
-// // The rootMargin squeezes that "line" to a thin band about 40% down the screen.
+// // IntersectionObserver ** tells u when a section crosses a line on the screen
+// // rootMargin makes that line a thin band ~40% down the screen
 // const watcher = new IntersectionObserver(
 //   function (entries) {
 //     entries.forEach(function (entry) {
