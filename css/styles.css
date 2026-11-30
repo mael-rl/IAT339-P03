@@ -470,6 +470,47 @@ footer a:focus {
   animation: float 4s ease-in-out infinite;
 }
 
+/* each word's spot around the hero */
+.hero-word.dance {
+  top: 12%;
+  left: 10%;
+}
+
+.hero-word.climb {
+  top: 40%;
+  left: 5%;
+}
+
+.hero-word.design {
+  top: 70%;
+  left: 9%;
+}
+
+.hero-word.stream {
+  top: 88%;
+  left: 30%;
+}
+
+.hero-word.content {
+  top: 10%;
+  right: 12%;
+}
+
+.hero-word.ugc {
+  top: 36%;
+  right: 5%;
+}
+
+.hero-word.teach {
+  top: 66%;
+  right: 10%;
+}
+
+.hero-word.code {
+  top: 86%;
+  right: 32%;
+}
+
 .hero-word:nth-child(even) {
   animation-delay: -2s;
 }
