@@ -17,8 +17,7 @@
         <div class="menu">
           <a href="index.html#work">(Works)</a>
           <a href="about.html">(About)</a>
-          <!-- **TODO** google drive resume link -->
-          <a href="#" target="_blank">(Resume)</a>
+          <a href="https://drive.google.com/file/d/1GdKAJljJVD9dFpdn2qLRAA_2git-swJX/view?usp=sharing" target="_blank">(Resume)</a>
         </div>
       </div>
     </header>
@@ -38,9 +37,7 @@
           <a href="#interactive_elements">Interactive Elements</a>,
           <a href="#text_elements">Text Elements</a>,
           <a href="#combined_elements">Combined Elements</a>,
-          <a href="#bio">Bio</a>, <a href="#process_1">Process: DJ NO MO</a>,
-          <a href="#process_2">Process: ROLLO</a>,
-          <a href="#templates">Page Templates</a>
+          <a href="#bio">Bio</a>, <a href="citations.html">Citations</a>
         </p>
       </nav>
     </div>
@@ -202,6 +199,30 @@
       </div>
     </section>
 
+    <!-- SPACING // -->
+    <section id="spacing">
+      <div class="container">
+        <h2>Spacing</h2>
+        <p>Everything is spaced in steps of 8.</p>
+        <ul>
+          <li><b>16px</b>: under headings and paragraphs.</li>
+          <li><b>24px</b>: between columns, under images, page side padding.</li>
+          <li><b>80px</b>: between chunks on a project page.</li>
+          <li><b>96px</b>: top and bottom of every section.</li>
+        </ul>
+
+        <h3>CSS selector:</h3>
+        <p>
+          <span class="selector">section</span><br />
+          <span class="selector">.container</span><br />
+          <span class="selector">.space</span>
+        </p>
+
+        <h3>Sample code:</h3>
+        <code>&lt;div class="row space"&gt; ... &lt;/div&gt;</code>
+      </div>
+    </section>
+
     <!-- INTERACTIVE ELEMENTS SECTION // -->
     <section id="interactive_elements">
       <div class="container">
@@ -220,15 +241,16 @@
 
           <h3>Sample code:</h3>
           <code
-            >&lt;a class="button" href="process-1.html"&gt;Read the
-            process&lt;/a&gt; &lt;a class="button button-outline"
-            href="index.html#work"&gt;&amp;larr; All work&lt;/a&gt;</code
+            >&lt;a class="button" href="djnomo.html"&gt;Read More&lt;/a&gt;
+            &lt;a class="button button-outline"
+            href="index.html#work"&gt;&amp;larr; All works&lt;/a&gt;</code
           >
 
           <h3>Rendered element:</h3>
-          <a class="button" href="process-1.html">Read the process</a>
+          <a class="button" href="djnomo.html">Read More</a>
           <a class="button button-outline" href="index.html#work"
-            >&larr; All work</a>
+            >&larr; All works</a
+          >
 
 
         <section>
@@ -247,14 +269,14 @@
 
           <h3>Sample code:</h3>
           <code
-            >&lt;p&gt;Read about my &lt;a href="process-2.html"&gt;ROLLO
-            process&lt;/a&gt; to see how we cut features.&lt;/p&gt;</code
+            >&lt;p&gt;Watch &lt;a href="wbrb.html"&gt;We'll Be Right
+            Back&lt;/a&gt;, our short animated film.&lt;/p&gt;</code
           >
 
           <h3>Rendered element:</h3>
           <p>
-            Read about my <a href="process-2.html">ROLLO process</a> to see how
-            we cut features.
+            Watch <a href="wbrb.html">We'll Be Right Back</a>, our short
+            animated film.
           </p>
         </section>
 
@@ -313,6 +335,35 @@
 
           <label for="email">Email</label>
           <input type="email" id="email" placeholder="you@example.com" />
+        </section>
+
+        <section>
+          <h2>Hover Words</h2>
+          <p class="grey">
+            The floating words on the landing page. Hover, tap or tab onto one
+            and the "Currently" line and background video change (hero.js). See
+            it live on the <a href="index.html">landing page</a>.
+          </p>
+
+          <h3>CSS selector:</h3>
+          <p>
+            <span class="selector">.hero-word</span><br />
+            <span class="selector">.hero-word:hover</span><br />
+            <span class="selector">.hero-word:focus</span>
+          </p>
+
+          <h3>Sample code:</h3>
+          <code
+            >&lt;button class="hero-word dance" data-doing="dancing @ Imagine
+            One Dance Studios" data-video="videos/dance.mp4"&gt;
+            (Dance) &lt;/button&gt;</code
+          >
+
+          <h3>Rendered element:</h3>
+          <!-- position static so they sit in a line here instead of floating -->
+          <button class="hero-word" style="position: static">(Dance)</button>
+          <button class="hero-word" style="position: static">(Climb)</button>
+          <button class="hero-word" style="position: static">(Code)</button>
         </section>
       </div>
     </section>
@@ -474,7 +525,7 @@
             &lt;div class="menu"&gt; &lt;a
             href="index.html#work"&gt;(Works)&lt;/a&gt; &lt;a
             href="about.html"&gt;(About)&lt;/a&gt; &lt;a
-            href="#"&gt;(Resume)&lt;/a&gt; &lt;/div&gt;
+            href="https://drive.google.com/file/d/1GdKAJljJVD9dFpdn2qLRAA_2git-swJX/view?usp=sharing"&gt;(Resume)&lt;/a&gt; &lt;/div&gt;
             &lt;/div&gt; &lt;/header&gt;</code
           >
 
@@ -487,31 +538,170 @@
               <div class="menu">
                 <a href="index.html#work">(Works)</a>
                 <a href="about.html">(About)</a>
-                <!-- **TODO** google drive resume link -->
-          <a href="#" target="_blank">(Resume)</a>
+          <a href="https://drive.google.com/file/d/1GdKAJljJVD9dFpdn2qLRAA_2git-swJX/view?usp=sharing" target="_blank">(Resume)</a>
               </div>
             </div>
           </header>
+
+        <section>
+          <h2>Work Card</h2>
+          <p class="grey">
+            On the landing page. The image and the button both go to the
+            project page.
+          </p>
+
+          <h3>CSS selector:</h3>
+          <p>
+            <span class="selector">.work</span><br />
+            <span class="selector">.work-link</span><br />
+            <span class="selector">.work-image</span>
+          </p>
+
+          <h3>Sample code:</h3>
+          <code
+            >&lt;div class="col work"&gt; &lt;a class="work-link"
+            href="djnomo.html"&gt; &lt;img class="work-image"
+            src="images/djnomo1.png" alt="DJ NO MO poster"&gt; &lt;/a&gt;
+            &lt;h3&gt;DJ NO MO&lt;/h3&gt; &lt;p class="grey"&gt;Interactive
+            Systems &amp;middot; Arduino&lt;/p&gt; &lt;p&gt;An interactive
+            music curator.&lt;/p&gt; &lt;a class="button"
+            href="djnomo.html"&gt;Read More&lt;/a&gt; &lt;/div&gt;</code
+          >
+
+          <h3>Rendered element:</h3>
+          <div class="row">
+            <div class="col work">
+              <a class="work-link" href="djnomo.html">
+                <img
+                  class="work-image"
+                  src="images/djnomo1.png"
+                  alt="DJ NO MO poster showing the 4 steps and our team testing the prototype"
+                />
+              </a>
+              <h3>DJ NO MO</h3>
+              <p class="grey">
+                Interactive Systems &middot; Arduino &middot; Processing
+              </p>
+              <p>An interactive music curator.</p>
+              <a class="button" href="djnomo.html">Read More</a>
+            </div>
+            <div class="col"></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Project Page Row</h2>
+          <p class="grey">
+            Text on the left, image on the right. Two images side by side use
+            the same row. On phones they stack.
+          </p>
+
+          <h3>CSS selector:</h3>
+          <p>
+            <span class="selector">.row</span><br />
+            <span class="selector">.col</span><br />
+            <span class="selector">.left</span><br />
+            <span class="selector">.pic</span><br />
+            <span class="selector">.cover</span><br />
+            <span class="selector">.space</span>
+          </p>
+
+          <h3>Sample code:</h3>
+          <code
+            >&lt;div class="row space"&gt; &lt;div class="col left"&gt;
+            &lt;h2&gt;Intro&lt;/h2&gt; &lt;p&gt;...&lt;/p&gt; &lt;/div&gt;
+            &lt;div class="col"&gt; &lt;img class="pic"
+            src="images/djnomo3.png" alt="..."&gt; &lt;/div&gt;
+            &lt;/div&gt;</code
+          >
+
+          <h3>Rendered element:</h3>
+          <div class="row">
+            <div class="col left">
+              <h3>Intro</h3>
+              <p>
+                DJ NO MO is an interactive music curator designed to improve
+                recommendation algorithms by engaging users through physical
+                inputs and emotion-driven metrics.
+              </p>
+            </div>
+            <div class="col">
+              <img
+                class="pic"
+                src="images/djnomo3.png"
+                alt="Black control board with the slider, servo arm and cut-outs for the sensors"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Video</h2>
+          <p class="grey">
+            YouTube embed, copied from YouTube &gt; Share &gt; Embed. Always
+            16:9 and full width.
+          </p>
+
+          <h3>CSS selector:</h3>
+          <p><span class="selector">.video</span></p>
+
+          <h3>Sample code:</h3>
+          <code
+            >&lt;iframe class="video"
+            src="https://www.youtube.com/embed/9k-ig7STyWI" title="We'll Be
+            Right Back short animated film" allowfullscreen&gt;&lt;/iframe&gt;</code
+          >
+        </section>
+
+        <section>
+          <h2>Footer</h2>
+          <p class="grey">
+            On every page. Logo + copyright, social icons (Font Awesome),
+            contact and site links.
+          </p>
+
+          <h3>CSS selector:</h3>
+          <p>
+            <span class="selector">footer</span><br />
+            <span class="selector">.footer-row</span><br />
+            <span class="selector">.footer-col</span><br />
+            <span class="selector">.footer-label</span><br />
+            <span class="selector">.footer-icons</span>
+          </p>
+
+          <h3>Sample code:</h3>
+          <code
+            >&lt;div class="footer-col"&gt; &lt;p
+            class="footer-label"&gt;Site&lt;/p&gt; &lt;a
+            href="styleguide.html"&gt;Style Guide&lt;/a&gt; &lt;a
+            href="citations.html"&gt;Citations&lt;/a&gt;
+            &lt;/div&gt;</code
+          >
+
+          <h3>Rendered element:</h3>
+          <p>See the bottom of this page.</p>
+        </section>
       </div>
     </section>
 
     <!-- // COMBINED ELEMENTS SECTION -->
 
-    <!-- BIO // -->
+    <!-- BIO // same as about.html -->
     <section id="bio">
       <div class="container">
-        <p class="label"></p>
         <h2>Bio</h2>
 
-        <p class="big-text">
-          I'm Marielle Reyes Lao, and I don't do just one thing. Why try one
-          when I can try all of them?
+        <p class="big-text">Hi! I'm Marielle Reyes Lao.</p>
+        <p>I'm 20 years old, and I'm still figuring it out.</p>
+        <p>
+          By day I'm a student at SFU SIAT, a Marketing + Designer at Imagine
+          One Studios and a UGC creator. Off the clock I dance, stream, rock
+          climb and make content.
         </p>
         <p>
-          By day I'm Marketing + Designer at Imagine One Studios. Off the clock
-          I dance, stream, rock climb and make content. My philosophy, i(M)RL,
-          reads a few ways: I'm RL, my initials MRL, and IRL, the real me behind
-          the screen. Like a product line, I keep shipping new versions.
+          My philosophy, i(M)RL, reads a few ways: MRL, my initials and family
+          name; IRL, the real me behind my online persona; and the (M), which
+          can be anything I want.
         </p>
         <p>
           <span class="highlight"
@@ -522,211 +712,7 @@
     </section>
     <!-- // BIO -->
 
-    <!-- PROCESS ANALYSIS 1 // -->
-    <section id="process_1">
-      <div class="container">
-        <p class="label"> Process analysis 01</p>
-        <h2>DJ NO MO</h2>
-        <p class="grey">
-          Interactive Systems &middot; Physical Computing &middot; Arduino
-          &middot; Processing &middot; 290 words
-        </p>
 
-        <div class="image-box">Add photo later!</div>
-        <div class="caption">
-        </div>
-
-        <section>
-          <h3>Intro</h3>
-          <p>
-            DJ NO MO is an interactive music curator built to make music
-            recommendation feel less like an algorithm and more like a person.
-            As lead programmer and system assembler, I integrated all the
-            hardware code, managed serial communication between Arduino and
-            Processing, and made sure the whole thing actually worked.
-          </p>
-        </section>
-
-        <section>
-          <h3>Problem Statement</h3>
-          <p>
-            Spotify's DJ feature is clever, but falls flat: visually bland,
-            cliché and predictable. We asked: what if music responded to your
-            body and emotions instead of just your listening history?
-          </p>
-        </section>
-
-        <section>
-          <h3>User</h3>
-          <p>
-            We designed for three listeners: the Passive Listener, who wants
-            effortless suggestions; the Expressive Mover, who craves a physical
-            experience tied to mood; and the Control Freak, who wants to make
-            the choice. Each shaped the input flow so every interaction felt
-            purposeful.
-          </p>
-        </section>
-
-        <section>
-          <h3>Research / Design</h3>
-          <p>
-            Spotify's bold visual language showed us how colour, contrast and
-            motion communicate mood instantly. That energy guided our vibrant
-            genre discs and responsive Processing animations.
-          </p>
-        </section>
-
-        <section>
-          <h3>Solution</h3>
-          <p>
-            The flow was intentionally step-by-step: place a coloured disc to
-            pick a genre, slide a control to set your mood, press buttons to
-            answer short questions, then apply pressure to influence the result.
-            Then the servomotor, LEDs and Processing visuals came alive. A
-            ritual, not a form.
-          </p>
-        </section>
-
-        <section>
-          <h3>Results</h3>
-          <p>
-            At our class showcase, users completed the full loop without
-            instruction. Feedback called it fun, surprising and more personal
-            than Spotify.
-          </p>
-        </section>
-
-        <section>
-          <h3>Challenges</h3>
-          <p>
-            I built everything in Arduino first, then hit a wall connecting
-            Processing and had to restart. Lesson: design the system before
-            writing code. Running multiple sensors also lagged until we split
-            the work: Arduino collects and transmits, Processing reads and
-            renders.
-          </p>
-        </section>
-
-        <section>
-          <h3>Reflection</h3>
-          <p>
-            Inspired by my background in dance, I think about timing, flow and
-            engagement when building systems. DJ NO MO is what I want to keep
-            making: technology that feels human, responsive and alive.
-          </p>
-        </section>
-        </div>
-      </div>
-    </section>
-    <!-- // PROCESS ANALYSIS 1 -->
-
-    <!-- PROCESS ANALYSIS 2 // -->
-    <section id="process_2">
-      <div class="container">
-        <p class="label"> Process analysis 02</p>
-        <h2>ROLLO</h2>
-        <p class="grey">
-          2-week team jam &middot; 4 designers &middot; 2025 &middot; Figma
-          &middot; UX/UI &middot; 298 words
-        </p>
-
-        <div class="image-box">Add photo later!</div>
-        <div class="caption">
-          <span>(Fig. 01)</span><span>ROLLO brand graphics</span>
-        </div>
-
-        <section>
-          <h3>Intro</h3>
-          <p>
-            ROLLO is a playful mobile app concept that ends the “I don’t know,
-            what do you wanna do?” loop. Four designers built it in a two-week
-            design jam, taking it from concept to high-fidelity Figma prototype.
-          </p>
-        </section>
-
-        <section>
-          <h3>Problem Statement</h3>
-          <p>
-            Making plans with friends rarely goes smoothly. Decision fatigue
-            kicks in fast: too many options, too much back-and-forth, and
-            suddenly nobody goes anywhere. Existing planning apps were too
-            complex, too serious or just not fun. Nobody was designing for
-            spontaneity.
-          </p>
-        </section>
-
-        <section>
-          <h3>User</h3>
-          <p>
-            We focused on Gen Z social planners, people who want to make plans,
-            not manage them. Competitive analysis and Gen Z design research
-            uncovered three mindsets: the Overthinker, who needs something to
-            decide for them; the Spontaneous One, who just needs a direction;
-            and the People Pleaser, who wants it fun and fair for everyone.
-          </p>
-        </section>
-
-        <section>
-          <h3>Research / Design</h3>
-          <p>
-            Every visual choice had a reason: a bold, high-contrast palette like
-            Spotify, Duolingo and BeReal, personality-forward sans-serif type,
-            and a mascot inspired by Duolingo's. ROLLO should feel like a friend
-            making a suggestion, not an algorithm.
-          </p>
-        </section>
-
-        <section>
-          <h3>Solution</h3>
-          <p>
-            One core interaction, done well: set your preferences, ROLLO
-            randomizes a suggestion, you go.
-          </p>
-        </section>
-
-        <section>
-          <h3>Results</h3>
-          <p>
-            No hard metrics in a two-week jam, but the prototype communicates
-            its value in under 10 seconds. Peer and mentor feedback highlighted
-            how cohesive the visual system felt and how quickly the interaction
-            made sense.
-          </p>
-        </section>
-
-        <section>
-          <h3>Challenges</h3>
-          <p>
-            Our first version tried to do everything at once: group syncing,
-            filters, saved lists and randomizing. It did none of them well. The
-            feedback was clear: every added feature made it feel more like the
-            planning apps we were trying to replace. So we cut them.
-          </p>
-        </section>
-
-        <section>
-          <h3>Reflection</h3>
-          <p>
-            Scope is a design decision: committing to one focused interaction
-            gave ROLLO its identity. And emotion is a feature. ROLLO could have
-            been a list with a randomize button. The personality is what makes
-            people connect.
-          </p>
-        </section>
-
-        </div>
-      </div>
-    </section>
-    <!-- // PROCESS ANALYSIS 2 -->
-
-    <section>
-      <div class="container">
-        <h1>Citation</h1>
-        <p>Button States for Landing Page: https://inclusive-components.design/toggle-button/ </p>
-      </div>
-    </section>
-
-    
     <footer>
       <div class="container footer-row">
         <!-- logo + copyright -->
@@ -736,13 +722,12 @@
         </div>
 
         <!-- SOCIALS // icons r from font awesome, cite it!! -->
-        <!-- **TODO** real insta + tiktok links -->
         <div class="footer-col">
           <p class="footer-label">Socials</p>
           <div class="footer-icons">
             <a href="https://www.linkedin.com/in/mreyeslao/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://www.tiktok.com/" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.instagram.com/marielle_rl/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@marielle.rl" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
             <a href="https://www.twitch.tv/mariellerl" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
           </div>
         </div>
@@ -757,6 +742,7 @@
         <div class="footer-col">
           <p class="footer-label">Site</p>
           <a href="styleguide.html">Style Guide</a>
+          <a href="citations.html">Citations</a>
           <a href="https://github.com/mael-rl/IAT339-P03">GitHub Repo</a>
         </div>
       </div>

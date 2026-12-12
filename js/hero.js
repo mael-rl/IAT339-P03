@@ -4,13 +4,16 @@
 const words = document.querySelectorAll(".hero-word");
 const current = document.querySelector("#current");
 const defaultText = current.textContent; // whatever's in the html
+const video = document.querySelector("#hero-video");
 
 function showDoing(event) {
   current.textContent = event.currentTarget.dataset.doing;
+  video.src = event.currentTarget.dataset.video;
 }
 
 function showDefault() {
   current.textContent = defaultText;
+  video.src = "videos/default.mp4";
 }
 
 words.forEach(function (word) {

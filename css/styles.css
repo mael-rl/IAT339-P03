@@ -222,6 +222,11 @@ a:focus {
 }
 
 /* grey box + real pics use the same class so nothing jumps */
+/* image that's also a link */
+.work-link {
+  display: block; /* wraps the whole image, not just a line */
+}
+
 .work-image {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -235,60 +240,42 @@ a:focus {
   margin-bottom: 24px;
 }
 
-/* ---------- all works page ---------- */
-.works-title {
-  margin-top: 96px;
-}
-
-.works-layout {
-  display: flex;
-  gap: 48px;
-}
-
-/* side index ** sticks while u scroll */
-.works-nav {
-  flex: 0 0 160px;
-  position: sticky;
-  top: 112px; /* header is 64px + some room */
-  align-self: flex-start;
-  padding-top: 64px;
-}
-
-.works-nav a {
+/* ---------- project pages ---------- */
+/* main photo at the top */
+.cover {
   display: block;
-  margin-bottom: 8px;
-  color: #5e5e5e;
-  font-size: 14px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  text-decoration: none;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 24px;
 }
 
-/* the section ur on (works.js adds this) */
-.works-nav a.active {
-  color: #0a0a0a;
+/* pics fill their column */
+.pic {
+  display: block;
+  width: 100%;
+  margin-bottom: 24px;
 }
 
-.works-nav a.active::before {
-  content: "→ ";
+/* youtube video ** 16:9 like the video */
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin-bottom: 80px;
 }
 
-.works-content {
-  flex: 1;
-  min-width: 0; /* stops the page from scrolling sideways */
+/* big gap after each chunk */
+.space {
+  margin-bottom: 80px;
 }
 
-.works-content section {
-  padding: 64px 0;
-  scroll-margin-top: 64px; /* so the header doesnt cover the heading */
+/* .col centres text so this puts it back to left */
+.left {
+  text-align: left;
 }
 
-/* extra room so the last one can still turn active */
-.works-content section:last-child {
-  min-height: 70vh;
-}
-
+/* ---------- grids (about page) ---------- */
 /* fits as many 220px+ columns as it can */
 .grid {
   display: grid;
@@ -298,11 +285,6 @@ a:focus {
 
 .grid .work-image {
   margin-bottom: 0;
-}
-
-/* wide ** travel pics */
-.work-image.wide {
-  aspect-ratio: 16 / 9;
 }
 
 /* pfp box, a lil taller than wide */
@@ -326,29 +308,9 @@ a:focus {
   flex: 1; /* gets whatever space is left */
 }
 
-/* tall ** phone vids (ugc, content) */
+/* tall ** phone vids */
 .work-image.tall {
   aspect-ratio: 9 / 16;
-}
-
-/* whole card is a link, title goes yellow on hover */
-.card {
-  display: block;
-  text-decoration: none;
-}
-
-.card:hover {
-  background: none;
-}
-
-.card h3 {
-  margin-top: 16px;
-  font-size: 21px;
-}
-
-.card:hover h3 {
-  background: #ffdd00;
-  display: inline-block;
 }
 
 /* ---------- footer ---------- */
@@ -431,11 +393,25 @@ footer a:focus {
   min-height: calc(100vh - 64px); /* full screen minus the header */
   padding: 48px 24px;
   border-top: 0;
-  /* background: #f2f2f2; **TODO** video bg later */
+  background: white;
+  overflow: hidden; /* hide any video that pokes out */
+  z-index: 0; /* keeps the video inside the hero */
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+}
+
+/* video covers the whole hero, behind the text */
+#hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fills the space without stretching */
+  z-index: -1; /* behind everything */
+  opacity: 0.4; /* faded so the text is easy to read */
 }
 
 .hero-text {
@@ -560,32 +536,6 @@ footer a:focus {
   .footer-row {
     flex-direction: column;
     gap: 32px;
-  }
-
-  /* side index turns into a row under the header */
-  .works-layout {
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .works-nav {
-    flex-basis: auto;
-    top: 64px;
-    z-index: 5;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
-    padding: 12px 0;
-    background: #ffffff;
-    border-bottom: 1px solid #d4d4d4;
-  }
-
-  .works-nav a {
-    margin-bottom: 0;
-  }
-
-  .works-title {
-    margin-top: 48px;
   }
 
   .hero-words {

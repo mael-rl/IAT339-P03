@@ -17,8 +17,7 @@
         <div class="menu">
           <a href="index.html#work">(Works)</a>
           <a href="about.html">(About)</a>
-          <!-- **TODO** google drive resume link -->
-          <a href="#" target="_blank">(Resume)</a>
+          <a href="https://drive.google.com/file/d/1GdKAJljJVD9dFpdn2qLRAA_2git-swJX/view?usp=sharing" target="_blank">(Resume)</a>
         </div>
       </div>
     </header>
@@ -32,79 +31,136 @@
           &middot; Processing &middot; Team of 4 &middot; 2025
         </p>
 
-        <!-- **TODO** swap this box for
-             <img class="work-image" src="images/djnomo.jpg" alt="DJ NO MO genre discs and controller"> -->
-        <div class="work-image">DJ NO MO image</div>
+        <!-- COVER // -->
+        <img
+          class="cover"
+          src="images/djnomo1.png"
+          alt="DJ NO MO poster showing the 4 steps and our team testing the prototype"
+        />
 
-        <!-- INTRO // -->
-        <h2>Intro</h2>
-        <p>
-          DJ NO MO is an interactive music curator built to make music
-          recommendation feel less like an algorithm and more like a person. As
-          lead programmer and system assembler, I integrated all the hardware
-          code, managed serial communication between Arduino and Processing, and
-          made sure the whole thing actually worked.
-        </p>
+        <!-- INTRO // text left, img right -->
+        <div class="row space">
+          <div class="col left">
+            <h2>Intro</h2>
+            <p>
+              DJ NO MO is an interactive music curator that engages users
+              through physical inputs and emotion-driven metrics. Built for
+              Introduction to Technological Systems, it uses buttons, a colour
+              sensor, a slider and a servomotor, all communicating through
+              Arduino with a Processing visualizer. As lead programmer and
+              system assembler, I integrated all the hardware code, managed
+              serial communication between Arduino and Processing, and made sure
+              the complete system worked.
+            </p>
+          </div>
+          <div class="col">
+            <img class="pic" src="images/djnomo3.png" alt="A proceeding prototype: black control board with the slider, servo arm and cut-outs for the sensors" />
+          </div>
+        </div>
 
-        <!-- PROBLEM STATEMENT // -->
-        <h2>Problem Statement</h2>
-        <p>
-          Spotify's DJ feature is clever, but falls flat: visually bland, cliché
-          and predictable. We asked: what if music responded to your body and
-          emotions instead of just your listening history?
-        </p>
+        <!-- PROBLEM STATEMENT + USER // side by side -->
+        <div class="row space">
+          <div class="col left">
+            <h2>Problem Statement</h2>
+            <p>
+              Spotify's DJ feature was clever, but its suggestions felt limited,
+              visually bland and predictable. Rather than mimic automated
+              curation, I wanted to explore how physical connection and
+              emotional expression could make it feel more human.
+            </p>
+          </div>
+          <div class="col left">
+            <h2>User</h2>
+            <p>
+              We designed for three listeners: the Passive Listener, who wants
+              effortless suggestions; the Expressive Mover, who craves a
+              physical experience tied to mood; and the Control Freak, who wants
+              to make the choice.
+            </p>
+          </div>
+        </div>
 
-        <!-- USER // -->
-        <h2>User</h2>
-        <p>
-          We designed for three listeners: the Passive Listener, who wants
-          effortless suggestions; the Expressive Mover, who craves a physical
-          experience tied to mood; and the Control Freak, who wants to make the
-          choice. Each shaped the input flow so every interaction felt
-          purposeful.
-        </p>
+        <!-- RESEARCH / DESIGN // text left, tall img right -->
+        <div class="row">
+          <div class="col left">
+            <h2>Research / Design</h2>
+            <p>
+              Spotify's bold visual language, from album covers to Wrapped
+              campaigns, showed me how colour, contrast and motion communicate
+              mood instantly. That energy guided our vibrant genre discs and
+              responsive Processing animations.
+            </p>
+            <p>
+              My role focused on system behaviour: how signals moved through
+              sensors, how decisions were processed and how outputs responded in
+              real time. I tested each component on its own before combining
+              them into one working system.
+            </p>
+          </div>
+          <div class="col">
+            <img class="pic" src="images/djnomo2.png" alt="The beginning stages of the physical model made by group members Stephanie and Faith" />
+          </div>
+        </div>
 
-        <!-- RESEARCH / DESIGN // -->
-        <h2>Research / Design</h2>
-        <p>
-          Spotify's bold visual language showed us how colour, contrast and
-          motion communicate mood instantly. That energy guided our vibrant
-          genre discs and responsive Processing animations.
-        </p>
+        <!-- 2 imgs side by side -->
+        <div class="row space">
+          <div class="col">
+            <img class="pic" src="images/djnomo5.jpg" alt="Early open wired prototype with breadboards, Arduino, LEDs, sensors and a sheet of coloured test circles" />
+          </div>
+          <div class="col">
+            <img class="pic" src="images/djnomo4.png" alt="The beginning stages of the physical model, sketching out sensor placement on cardboard" />
+          </div>
+        </div>
 
-        <!-- SOLUTION // -->
+        <!-- SOLUTION // full width, 2 imgs under -->
         <h2>Solution</h2>
         <p>
-          The flow was intentionally step-by-step: place a coloured disc to pick
-          a genre, slide a control to set your mood, press buttons to answer
-          short questions, then apply pressure to influence the result. Then the
-          servomotor, LEDs and Processing visuals came alive. A ritual, not a
-          form.
+          Users place a coloured disc to pick a genre, slide a control to set
+          their mood, press buttons to answer short questions and apply pressure
+          to influence the result. Then the servomotor, LEDs and Processing
+          visuals respond, making the flow intuitive, playful and physical.
         </p>
 
-        <!-- RESULTS // -->
-        <h2>Results</h2>
-        <p>
-          At our class showcase, users completed the full loop without
-          instruction. Feedback called it fun, surprising and more personal than
-          Spotify.
-        </p>
+        <div class="row space">
+          <div class="col">
+            <img class="pic" src="images/djnomo6.jpg" alt="Processing screen: Pick a disc! You have chosen Rock, with an orange spinning record" />
+          </div>
+          <div class="col">
+            <img class="pic" src="images/djnomo7.jpg" alt="Processing screen: Pick a disc! You have chosen EDM, with a green spinning record" />
+          </div>
+        </div>
 
-        <!-- CHALLENGES // -->
-        <h2>Challenges</h2>
-        <p>
-          I built everything in Arduino first, then hit a wall connecting
-          Processing and had to restart. Lesson: design the system before
-          writing code. Running multiple sensors also lagged until we split the
-          work: Arduino collects and transmits, Processing reads and renders.
-        </p>
+        <!-- RESULTS + CHALLENGES // stacked left, code img right -->
+        <div class="row space">
+          <div class="col left">
+            <h2>Results</h2>
+            <p>
+              At our class showcase, users completed the full loop without
+              instruction. Feedback called it fun, surprising and more personal
+              than Spotify.
+            </p>
+
+            <h2>Challenges</h2>
+            <p>
+              I first coded everything in Arduino, then had to restart to make
+              the visuals work with Processing. The system also lagged with
+              multiple sensors running at once, so I restructured it: Arduino
+              collects and transmits, Processing reads and renders. Refining the
+              data format made it much faster.
+            </p>
+          </div>
+          <div class="col">
+            <img class="pic" src="images/djnomo8.png" alt="Arduino code reading values from the sensors and buttons and sending them to the serial port" />
+          </div>
+        </div>
 
         <!-- REFLECTION // -->
         <h2>Reflection</h2>
         <p>
-          Inspired by my background in dance, I think about timing, flow and
-          engagement when building systems. DJ NO MO is what I want to keep
-          making: technology that feels human, responsive and alive.
+          I'm drawn to the space where physical interaction meets digital
+          behaviour. Inspired by dance, I think about timing, flow and
+          engagement when designing systems. DJ NO MO represents what I want to
+          keep making: technology that feels human, responsive and alive.
         </p>
 
         <!-- BACK BUTTON // -->
@@ -123,7 +179,6 @@
         </div>
 
         <!-- SOCIALS // icons r from font awesome, cite it!! -->
-        <!-- **TODO** real insta + tiktok links -->
         <div class="footer-col">
           <p class="footer-label">Socials</p>
           <div class="footer-icons">
@@ -132,10 +187,10 @@
               aria-label="LinkedIn"
               ><i class="fa-brands fa-linkedin"></i
             ></a>
-            <a href="https://www.instagram.com/" aria-label="Instagram"
+            <a href="https://www.instagram.com/marielle_rl/" aria-label="Instagram"
               ><i class="fa-brands fa-instagram"></i
             ></a>
-            <a href="https://www.tiktok.com/" aria-label="TikTok"
+            <a href="https://www.tiktok.com/@marielle.rl" aria-label="TikTok"
               ><i class="fa-brands fa-tiktok"></i
             ></a>
             <a href="https://www.twitch.tv/mariellerl" aria-label="Twitch"
@@ -154,6 +209,7 @@
         <div class="footer-col">
           <p class="footer-label">Site</p>
           <a href="styleguide.html">Style Guide</a>
+          <a href="citations.html">Citations</a>
           <a href="https://github.com/mael-rl/IAT339-P03">GitHub Repo</a>
         </div>
       </div>

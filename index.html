@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Marielle Reyes Lao | Portfolio</title>
-    <!-- TODO: CITATION PAGE!!! -->
     <link rel="stylesheet" href="css/styles.css" />
     <link
       rel="stylesheet"
@@ -18,15 +17,14 @@
         <div class="menu">
           <a href="index.html#work">(Works)</a>
           <a href="about.html">(About)</a>
-          <!-- **TODO** google drive resume link -->
-          <a href="#" target="_blank">(Resume)</a>
+          <a href="https://drive.google.com/file/d/1GdKAJljJVD9dFpdn2qLRAA_2git-swJX/view?usp=sharing" target="_blank">(Resume)</a>
         </div>
       </div>
     </header>
 
     <!-- HERO // -->
-    <!-- **TODO** video bg goes here eventually -->
     <section class="hero">
+      <video id="hero-video" src="videos/default.mp4" autoplay muted loop playsinline></video>
       <div class="hero-text">
         <h1>
           Moving through creative mediums. Bound by
@@ -47,42 +45,56 @@
         <button
           class="hero-word dance"
           data-doing="dancing @ Imagine One Dance Studios"
+          data-video="videos/dance.mp4"
         >
           (Dance)
         </button>
-        <button class="hero-word climb" data-doing="climbing V3s @ HIVE">
+        <button
+          class="hero-word climb"
+          data-doing="climbing V3s @ HIVE"
+          data-video="videos/climb.mp4"
+        >
           (Climb)
         </button>
         <button
           class="hero-word design"
           data-doing="a design coord @ Imagine One Dance Studios"
+          data-video="videos/design.mp4"
         >
           (Design)
         </button>
         <button
           class="hero-word stream"
           data-doing="streaming on Twitch.tv/mariellerl"
+          data-video="videos/stream.mp4"
         >
           (Stream)
         </button>
         <button
           class="hero-word content"
           data-doing="making content for my personal brand"
+          data-video="videos/content.mp4"
         >
           (Content)
         </button>
-        <button class="hero-word ugc" data-doing="filming UGC for brands like">
+        <button
+          class="hero-word ugc"
+          data-doing="filming UGC for brands like OpenArt, Artlist, PicsArt..."
+          data-video="videos/ugc.mp4"
+        >
           (UGC)
         </button>
         <button
           class="hero-word teach"
           data-doing="teaching coding & AI workshop w/ UTG Academy"
+          data-video="videos/teach.mp4"
         >
           (Teach)
         </button>
         <button
           class="hero-word code"
           data-doing="coding games, systems, and websites"
+          data-video="videos/code.mp4"
         >
           (Code)
         </button>
@@ -95,18 +107,16 @@
       <div class="container">
         <h2>Design Works</h2>
 
-        <p>
-          <a class="button button-outline" href="works.html">View all works</a>
-        </p>
-
         <div class="row">
           <!-- dj no mo -->
           <div class="col work">
-            <img
-              class="work-image"
-              src="images/djnomo1.png"
-              alt="DJ NO MO poster and image"
-            />
+            <a class="work-link" href="djnomo.html">
+              <img
+                class="work-image"
+                src="images/djnomo1.png"
+                alt="DJ NO MO poster and image"
+              />
+            </a>
 
             <h3>DJ NO MO</h3>
             <p class="grey">
@@ -120,24 +130,26 @@
             <a class="button" href="djnomo.html">Read More</a>
           </div>
 
-          <!-- rollo -->
+          <!-- we'll be right back -->
           <div class="col work">
-            <img
-              class="work-image"
-              src="./images/rollo1.png"
-              alt="ROLLO poster & app screens"
-            />
+            <a class="work-link" href="wbrb.html">
+              <img
+                class="work-image"
+                src="images/wbrb1.jpg"
+                alt="Dark purple living room lit only by the glow of a TV, from the animation We'll Be Right Back"
+              />
+            </a>
 
-            <h3>ROLLO</h3>
+            <h3>We'll Be Right Back</h3>
             <p class="grey">
-              UX/UI; Product Design &middot; Figma &middot; 2-week design jam
+              3D Animation &middot; Maya &middot; Modeling &amp; Environment
               &middot; Team of 4
             </p>
             <p>
-              A playful mobile app concept that ends the "I don't know, what do
-              you wanna do?" loop.
+              A short horror-comedy film where late-night channel surfing pulls a
+              lonely old man into the void of his TV.
             </p>
-            <a class="button" href="rollo.html">Read More</a>
+            <a class="button" href="wbrb.html">Read More</a>
           </div>
         </div>
       </div>
@@ -153,7 +165,6 @@
         </div>
 
         <!-- SOCIALS // icons r from font awesome, cite it!! -->
-        <!-- **TODO** real insta + tiktok links -->
         <div class="footer-col">
           <p class="footer-label">Socials</p>
           <div class="footer-icons">
@@ -162,10 +173,10 @@
               aria-label="LinkedIn"
               ><i class="fa-brands fa-linkedin"></i
             ></a>
-            <a href="https://www.instagram.com/" aria-label="Instagram"
+            <a href="https://www.instagram.com/marielle_rl/" aria-label="Instagram"
               ><i class="fa-brands fa-instagram"></i
             ></a>
-            <a href="https://www.tiktok.com/" aria-label="TikTok"
+            <a href="https://www.tiktok.com/@marielle.rl" aria-label="TikTok"
               ><i class="fa-brands fa-tiktok"></i
             ></a>
             <a href="https://www.twitch.tv/mariellerl" aria-label="Twitch"
@@ -184,6 +195,7 @@
         <div class="footer-col">
           <p class="footer-label">Site</p>
           <a href="styleguide.html">Style Guide</a>
+          <a href="citations.html">Citations</a>
           <a href="https://github.com/mael-rl/IAT339-P03">GitHub Repo</a>
         </div>
       </div>
