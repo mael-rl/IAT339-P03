@@ -7,13 +7,34 @@ const defaultText = current.textContent; // whatever's in the html
 const video = document.querySelector("#hero-video");
 
 function showDoing(event) {
-  current.textContent = event.currentTarget.dataset.doing;
-  video.src = event.currentTarget.dataset.video;
+  const word = event.currentTarget;
+  current.textContent = word.dataset.doing;
+
+  if (word.dataset.image) {
+    // no video for this one ** stop the video and show a picture instead
+    video.removeAttribute("src");
+    video.load();
+    video.poster = word.dataset.image;
+  } else {
+    video.poster = "";
+    video.src = word.dataset.video;
+  }
+
+  // data-fit="contain" ** show the whole video (keeps vertical ones vertical)
+  if (word.dataset.fit) {
+    video.style.objectFit = word.dataset.fit;
+  } else {
+    video.style.objectFit = "";
+  }
 }
 
 function showDefault() {
   current.textContent = defaultText;
-  video.src = "videos/default.mp4";
+  // no hover ** no video, just the plain background
+  video.poster = "";
+  video.style.objectFit = "";
+  video.removeAttribute("src");
+  video.load();
 }
 
 words.forEach(function (word) {
